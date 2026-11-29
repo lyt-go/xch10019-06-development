@@ -25,7 +25,7 @@ export async function listEntries(
 
 export async function createEntry(
   key: string,
-  values: Record<string, string>,
+  values: Record<string, unknown>,
 ): Promise<ActionResult> {
   const response = await request(`/api/${key}`, {
     method: 'POST',
@@ -42,6 +42,17 @@ export async function runAction(
   const response = await request(`/api/${key}/${id}/actions`, {
     method: 'POST',
     body: JSON.stringify({ action }),
+  })
+  return await response.json()
+}
+
+export async function supplementTemperature(
+  id: number,
+  温度记录: { 开始时间: string; 结束时间: string; 运输区间?: string; 记录来源?: string }[],
+): Promise<ActionResult> {
+  const response = await request(`/api/sample_submission/${id}/supplement-temperature`, {
+    method: 'POST',
+    body: JSON.stringify({ 温度记录 }),
   })
   return await response.json()
 }

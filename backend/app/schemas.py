@@ -29,3 +29,14 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+
+
+class TemperatureSegmentPayload(BaseModel):
+    开始时间: str
+    结束时间: str
+    运输区间: str | None = None
+    记录来源: str | None = None
+
+
+class SupplementTemperaturePayload(BaseModel):
+    温度记录: list[TemperatureSegmentPayload] = Field(default_factory=list)

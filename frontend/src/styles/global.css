@@ -251,3 +251,27 @@ h2 {
     max-height: 90dvh;
   }
 }
+
+/* 样本送检 / 数据分析受理 */
+.status-pill { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #e7eef0; font-size: 12px; white-space: nowrap; }
+.status-pill.status-bad { background: #fde2e1; color: #b42318; }
+.kind-pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; white-space: nowrap; }
+.kind-precheck { background: #e0ecff; color: #1d4ed8; }
+.kind-formal { background: #dcf5e7; color: #15803d; }
+.kind-common { background: #eef2f0; color: #50665e; }
+.eligibility-cell { font-size: 12px; color: #3f544d; min-width: 220px; }
+.eligibility-cell p { margin: 2px 0; }
+.detail-row td { background: #f8faf9; }
+.detail-grid { display: grid; grid-template-columns: 150px 1fr; gap: 6px 14px; margin: 0; }
+.detail-grid dt { font-size: 12px; color: var(--muted); }
+.detail-grid dd { margin: 0; font-size: 13px; }
+.interval-list { margin: 4px 0; padding-left: 18px; font-size: 12px; }
+.interval-list ul { padding-left: 16px; color: var(--muted); }
+.linked-tag { display: inline-block; margin: 0 6px 4px 0; padding: 2px 8px; border: 1px solid var(--border); border-radius: 999px; font-size: 12px; background: #fff; }
+.warn-text { color: #b45309; }
+.form-hint { font-size: 12px; color: var(--muted); margin: 6px 0; }
+.modal-wide { width: min(760px, 100%); }
+.segment-editor { border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin: 10px 0; background: #fafbfc; }
+.segment-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 13px; }
+.segment-row { display: flex; gap: 8px; margin-bottom: 8px; flex-wrap: wrap; }
+.segment-row input { flex: 1 1 120px; min-width: 0; border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px; }

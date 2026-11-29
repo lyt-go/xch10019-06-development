@@ -5,7 +5,14 @@ export type EntryRow = {
   status: string
   pending: boolean
   abnormal: boolean
-  [field: string]: string | number | boolean
+  [field: string]: string | number | boolean | unknown[] | Record<string, unknown> | null | undefined
+}
+
+export type TemperatureSegment = {
+  开始时间: string
+  结束时间: string
+  运输区间?: string
+  记录来源?: string
 }
 
 export type ModuleMeta = {
@@ -18,6 +25,8 @@ export type ModuleMeta = {
   actions: string[]
   actionTargets: Record<string, string>
   hold?: { action: string; source: string; match_field: string; source_status: string; message: string } | null
+  /** 由后端计算、登记时不需要填写的只读字段。 */
+  readonlyFields?: string[]
   metrics: string[]
 }
 

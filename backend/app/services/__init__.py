@@ -11,6 +11,7 @@ from app.services.population_census import PopulationCensusService
 from app.services.migration_track import MigrationTrackService
 from app.services.rescue_record import RescueRecordService
 from app.services.genetic_sample import GeneticSampleService
+from app.services.sample_submission import SampleSubmissionService
 from app.services.patrol_record import PatrolRecordService
 from app.services.photo_archive import PhotoArchiveService
 from app.services.research_output import ResearchOutputService
@@ -31,6 +32,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "migration_track": MigrationTrackService(),
     "rescue_record": RescueRecordService(),
     "genetic_sample": GeneticSampleService(),
+    "sample_submission": SampleSubmissionService(),
     "patrol_record": PatrolRecordService(),
     "photo_archive": PhotoArchiveService(),
     "research_output": ResearchOutputService(),
